@@ -1,0 +1,5 @@
+PySide6>=6.5.0
+pyserial>=3.5
+numpy>=1.24.0
+sqlalchemy>=2.0.0
+pyinstaller>=6.0.0

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec
+*.manifest
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Project data (user-specific)
+data/calibration.db
+data/logs/
+data/settings.json
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
